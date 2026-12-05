@@ -219,7 +219,7 @@ This project exists thanks to all the people who contribute. We welcome new cont
 
 **Want to contribute?** Check out our [Contributing Guidelines](CONTRIBUTING.md) to get started.
 
-### Financial Contributors
+## Financial Contributors
 
 Become a financial contributor and help sustain this project's development.
 

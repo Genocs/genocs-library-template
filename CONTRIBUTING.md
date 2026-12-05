@@ -1,93 +1,86 @@
-# Contributing to Genocs Library Template
+# Contributing
 
-Thank you for helping improve the Genocs Library Template. Contributions are welcome in the form of bug reports, feature proposals, documentation, tests, and code changes.
+When contributing to this repository, please first discuss the change you wish to make via issue,
+email, or any other method with the owners of this repository before making a change.
 
-Please read the [Code of Conduct](CODE_OF_CONDUCT.md) before participating. By contributing to this project, you agree to follow it.
+Please note we have a code of conduct, please follow it in all your interactions with the project.
 
-## Before You Start
+## Pull Request Process
 
-- Search existing [issues](https://github.com/Genocs/enterprise-app/issues) and pull requests before opening a new one.
-- For bugs, include a minimal reproduction and the environment details requested by the [bug report template](.github/ISSUE_TEMPLATE/bug_report.yml).
-- For enhancements, describe the problem, proposed solution, benefit, and alternatives using the [enhancement template](.github/ISSUE_TEMPLATE/enhancement.yml).
-- For larger changes, open an issue first so the approach can be discussed before implementation begins.
+1. Ensure any install or build dependencies are removed before the end of the layer when doing a
+   build.
+2. Update the README.md with details of changes to the interface, this includes new environment
+   variables, exposed ports, useful file locations and container parameters.
+3. Increase the version numbers in any examples files and the README.md to the new version that this
+   Pull Request would represent.
+4. You may merge the Pull Request in once you have the sign-off of two other developers, or if you
+   do not have permission to do that, you may request the second reviewer to merge it for you.
 
-## Development Setup
+## Code of Conduct
 
-Install the following tools:
+### Our Pledge
 
-- [.NET SDK 10.0.403](https://dotnet.microsoft.com/download/dotnet/10.0), or a compatible SDK allowed by `global.json`
-- [Git](https://git-scm.com/)
-- [Docker](https://docs.docker.com/get-docker/) when working on integrations that require local infrastructure
-- A supported editor such as [Visual Studio](https://visualstudio.microsoft.com/) or [Visual Studio Code](https://code.visualstudio.com/)
+In the interest of fostering an open and welcoming environment, we as
+contributors and maintainers pledge to making participation in our project and
+our community a harassment-free experience for everyone, regardless of age, body
+size, disability, ethnicity, gender identity and expression, level of experience,
+nationality, personal appearance, race, religion, or sexual identity and
+orientation.
 
-Clone the repository and create a feature branch:
+### Our Standards
 
-```bash
-git clone https://github.com/Genocs/genocs-library-template.git
-cd genocs-library-template
-git switch -c <short-description>
-```
+Examples of behavior that contributes to creating a positive environment
+include:
 
-The repository includes local tool configuration in `dotnet-tools.json`. Restore tools when a task requires them:
+* Using welcoming and inclusive language
+* Being respectful of differing viewpoints and experiences
+* Gracefully accepting constructive criticism
+* Focusing on what is best for the community
+* Showing empathy towards other community members
 
-```bash
-dotnet tool restore
-```
+Examples of unacceptable behavior by participants include:
 
-Some integration and container tests require services such as MongoDB, Redis, RabbitMQ, or SQL Server. See the infrastructure documentation and the relevant test project before running those tests.
+* The use of sexualized language or imagery and unwelcome sexual attention or
+advances
+* Trolling, insulting/derogatory comments, and personal or political attacks
+* Public or private harassment
+* Publishing others' private information, such as a physical or electronic
+  address, without explicit permission
+* Other conduct which could reasonably be considered inappropriate in a
+  professional setting
 
-## Build and Test
+### Our Responsibilities
 
-Run the standard validation commands from the repository root:
+Project maintainers are responsible for clarifying the standards of acceptable
+behavior and are expected to take appropriate and fair corrective action in
+response to any instances of unacceptable behavior.
 
-```bash
-dotnet restore
-dotnet build --no-restore
-dotnet test --no-build
-dotnet pack --no-build
-```
+Project maintainers have the right and responsibility to remove, edit, or
+reject comments, commits, code, wiki edits, issues, and other contributions
+that are not aligned to this Code of Conduct, or to ban temporarily or
+permanently any contributor for other behaviors that they deem inappropriate,
+threatening, offensive, or harmful.
 
-Before opening a pull request:
+### Scope
 
-- Confirm the solution builds without errors.
-- Run the tests relevant to your change and record any required infrastructure.
-- Check that new or changed behavior has appropriate unit, integration, or end-to-end coverage.
-- Review the diff for accidental formatting, generated files, secrets, or unrelated changes.
-- Update documentation and changelog content when the public behavior changes.
+This Code of Conduct applies both within project spaces and in public spaces
+when an individual is representing the project or its community. Examples of
+representing a project or community include using an official project e-mail
+address, posting via an official social media account, or acting as an appointed
+representative at an online or offline event. Representation of a project may be
+further defined and clarified by project maintainers.
 
-## Coding Guidelines
+### Enforcement
 
-- Follow the existing C# conventions and repository analyzers.
-- Keep changes focused and preserve existing public APIs unless a breaking change is intentional and discussed.
-- Prefer clear names and self-documenting code. Comments should explain business context or architectural decisions, not restate code.
-- Use the existing dependency injection, repository, validation, messaging, and telemetry patterns in the affected area.
-- Do not commit credentials, connection strings containing secrets, local settings, build output, or test artifacts.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be
+reported by contacting the project team at `info@genocs.com` . All
+complaints will be reviewed and investigated and will result in a response that
+is deemed necessary and appropriate to the circumstances. The project team is
+obligated to maintain confidentiality with regard to the reporter of an incident.
+Further details of specific enforcement policies may be posted separately.
 
-## Commits and Branches
+Project maintainers who do not follow or enforce the Code of Conduct in good
+faith may face temporary or permanent repercussions as determined by other
+members of the project's leadership.
 
-Use a short-lived branch based on the current `main` branch. Keep commits focused, with clear messages written in the imperative mood, for example:
-
-```text
-Add validation for product creation
-Fix retry handling for order messages
-```
-
-Avoid mixing unrelated refactoring with a feature or bug fix. If a change is large, split it into reviewable commits where practical.
-
-## Pull Requests
-
-Open a pull request against `main` after the change is ready for review. The [pull request template](.github/pull_request_template.md) describes the information reviewers need.
-
-A pull request should:
-
-- Explain what changed and why it is needed.
-- Link related issues using closing keywords where appropriate, such as `Closes #123`.
-- Describe how the change was tested, including any Docker or external service requirements.
-- Include documentation or tests when they are part of the change.
-- Keep the scope small enough to review confidently.
-
-Maintainers may request revisions, tests, documentation, or design discussion before merging. Please respond to review feedback constructively and keep the conversation focused on improving the project.
-
-## Questions and Support
-
-Use GitHub issues for reproducible bugs and feature requests. For general questions, consult the [project README](README.md) and the [project documentation](https://genocs-blog.netlify.app) before opening an issue.
+[version]: http://contributor-covenant.org/version/1/4/

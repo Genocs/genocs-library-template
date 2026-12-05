@@ -5,10 +5,10 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <!-- Keep package type as 'Template' to show the package as a template package on nuget.org and make your template available in dotnet new search.-->
-    <PackageType>Template</PackageType>    
+    <PackageType>Template</PackageType>
     <PackageId>Genocs.Library.Template</PackageId>
     <PackageVersion>3.0.1</PackageVersion>
-    <Title>Genocs - Library Web Api Template</Title>
+    <Title>Genocs - Library Template</Title>
     <Authors>Nocco Giovanni Emanuele</Authors>
     <Description>Template designed for Genocs Library.</Description>
     <PackageTags>architecture boilerplate ddd design-patterns docker domain driven design dotnet dotnetcore dotnet-core dotnet-template microservice microservices rabbitmq service bus solid solid-principles templating webapi</PackageTags>
@@ -19,7 +19,8 @@
     <RepositoryType>git</RepositoryType>
     <Copyright>Copyright (c) 2026 Genocs Services</Copyright>
     <IncludeContentInPack>true</IncludeContentInPack>
-    <PackageReleaseNotes>    </PackageReleaseNotes>
+    <PackageReleaseNotes>
+    </PackageReleaseNotes>
     <Language>en-US</Language>
     <IncludeBuildOutput>false</IncludeBuildOutput>
     <IncludeSymbols>false</IncludeSymbols>

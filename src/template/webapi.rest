@@ -1,4 +1,8 @@
-@url = http://localhost:5500
+# Use with Docker Compose to run the application and test the endpoints.
+# @url = http://localhost:5500
+
+# Use with Visual Studio to run the application and test the endpoints.
+@url = http://localhost:5071
 
 ### Home
 GET {{url}}/home/ HTTP/1.1

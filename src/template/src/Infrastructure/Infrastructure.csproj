@@ -9,7 +9,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Genocs.Logging" Version="9.1.0" />
+        <PackageReference Include="Genocs.Logging" Version="9.2.0-beta03" />
     </ItemGroup>
 
     <ItemGroup>

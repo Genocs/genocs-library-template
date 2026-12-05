@@ -36,11 +36,11 @@ public class FileUploadController : ControllerBase
     /// <example>
     /// POST /FileUpload?fileTag=documents
     /// Content-Type: multipart/form-data
-    /// 
+    ///
     /// Form data:
     /// - docs: [file1.pdf]
     /// - docs: [file2.docx]
-    /// 
+    ///
     /// Response: "done"
     /// </example>
     /// <remarks>
@@ -55,7 +55,7 @@ public class FileUploadController : ControllerBase
     /// - Store files to disk or cloud storage
     /// - Process or analyze file contents
     /// - Save file metadata to database
-    /// - Return meaningful response data
+    /// - Return meaningful response data.
     /// </para>
     /// <para>
     /// Consider implementing additional validation such as:
