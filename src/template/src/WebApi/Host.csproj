@@ -18,7 +18,7 @@
         <PackageReference Include="Genocs.Persistence.MongoDb" Version="9.2.0-beta03" />
         <PackageReference Include="Genocs.Persistence.Redis" Version="9.2.0-beta03" />
         <PackageReference Include="Genocs.Secrets.HashicorpKeyVault" Version="9.2.0-beta03" />
-        <PackageReference Include="Genocs.Logging" Version="9.2.0-beta03" />
+        <PackageReference Include="Genocs.Logging" Version="9.2.0-beta06" />
         <PackageReference Include="Genocs.Telemetry" Version="9.2.0-beta03" />
         <PackageReference Include="Genocs.WebApi.Security" Version="9.2.0-beta03" />
         <PackageReference Include="Genocs.WebApi.OpenApi" Version="9.2.0-beta03" />

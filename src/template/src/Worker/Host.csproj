@@ -17,7 +17,7 @@
     </ItemGroup>
 
     <ItemGroup Label="Genocs Packages">
-        <PackageReference Include="Genocs.Logging" Version="9.2.0-beta03" />
+        <PackageReference Include="Genocs.Logging" Version="9.2.0-beta06" />
         <PackageReference Include="Genocs.Telemetry" Version="9.2.0-beta03" />
         <PackageReference Include="Genocs.Messaging.RabbitMQ" Version="9.2.0-beta03" />
         <PackageReference Include="Genocs.Persistence.MongoDB" Version="9.2.0-beta03" />
